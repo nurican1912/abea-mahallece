@@ -28,8 +28,10 @@ Yayın: Vercel bu depoyu olduğu gibi yayınlar (ayar gerekmez). `main` dalına 
 | `assets/img/` | Mahallece logosu, Avrasya Tüneli logosu, sekme ikonu, paylaşım önizleme görseli |
 
 Metinler `MAHALLECE.docx`ten (Aralık 2026 revizyonu) alındı. Logonun orijinal dosyası olmadığından
-Mahallece logosu bu Word dosyasının içindeki şeffaf PNG'den çıkarıldı; orijinal (SVG) gelirse
-`assets/img/` içindeki dosyalar onunla yenilenir.
+Mahallece logosu (`mahallece-logo.svg`) eldeki en büyük görselden (1600 px) vektöre çevrildi:
+şekiller kenar izlemeyle çizildi, halkaların renkleri görselden açı açı ölçüldü; kaynakla
+şekil örtüşmesi %99. Vektör olduğu için her ekranda nettir. Tasarımcının orijinal dosyası
+gelirse onunla değiştirilmesi en doğrusudur.
 
 "Aklınıza Takılabilecek Sorular" bölümü tarayıcının kendi açılır kutusuyla (`<details>`) yapıldı;
 JavaScript olmadan da çalışır, JavaScript varsa `main.js` cevabı yumuşakça açıp kapatır (ana sitedeki

@@ -174,13 +174,20 @@ a { color: inherit; }
   margin-inline: auto;
 }
 
-/* İki bilgi tek kutuda; dar ekranda alt alta, genişte yan yana (arada çizgi) */
+/* İki bilgi; çerçeve yok. Dar ekranda alt alta, genişte yan yana; arada ince çizgi. */
 .facts {
   display: grid;
   max-width: 36rem;
   margin: 2rem auto 0;
-  border: 1px solid var(--line);
-  border-radius: 0.75rem;
+}
+
+/* "KADIKÖY": bilginin ana satırı */
+.facts__main {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
 }
 
 .facts__item { padding: 1rem 1.25rem; }
