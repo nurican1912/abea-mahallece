@@ -4,15 +4,25 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mahallece – Afet Risk Azaltma Gönüllü Ağı</title>
-  <meta name="description" content="Avrasya Tüneli ile Afet Bilinci Eğitim ve Araştırma Derneği iş birliğiyle Acıbadem'de yürütülen afet risk azaltma gönüllü ağı projesi.">
+  <meta name="description" content="Afet Bilinci Eğitim ve Araştırma Derneği ve Avrasya Tüneli iş birliğiyle Üsküdar–Acıbadem ve Kadıköy–Koşuyolu mahallelerinde afet risk azaltma gönüllü ağı. Ücretsiz eğitimler, gönüllü başvuruları açık.">
   <!-- DEMO: yayına alınırken bu satır ve robots.txt'teki engel kaldırılır. -->
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#28ade5">
+  <meta name="theme-color" content="#169cd5">
+
+  <!-- Bağlantı WhatsApp ve sosyal medyada paylaşılınca görünen önizleme.
+       Görsel adresi tam yazılmalı; alan adı bağlanınca bu adres de ona çevrilir. -->
   <meta property="og:title" content="Mahallece – Afet Risk Azaltma Gönüllü Ağı">
-  <meta property="og:description" content="Acıbadem'de mahallenin kendi gönüllüleriyle afet risk azaltma. Gönüllü başvuruları açık.">
+  <meta property="og:description" content="Beklenen İstanbul depremine “mahallece” hazırlanıyoruz. Acıbadem ve Koşuyolu’nda ücretsiz eğitimler; gönüllü başvuruları açık.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="tr_TR">
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <meta property="og:image" content="https://abea-mahallece.vercel.app/assets/img/mahallece-paylasim.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mahallece – Afet Risk Azaltma Gönüllü Ağı logosu">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/favicon.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -64,116 +74,153 @@
         <img class="logos__partner" src="assets/img/avrasya-tuneli.png" width="729" height="300" alt="Avrasya Tüneli">
       </div>
 
-      <a class="button button--cta button--compact" href="https://form.jotform.com/262603393965061" data-open-form aria-controls="basvuru">
+      <a class="button button--cta button--compact" href="https://form.jotform.com/263355999689990" data-open-form aria-controls="basvuru">
         Gönüllü Ol
       </a>
     </div>
   </header>
 
   <main id="icerik">
-    <!-- ===== Giriş ===== -->
+    <!-- ===== Giriş: iş birliği satırı, logo, nerede / ne zaman, çağrı ===== -->
     <section class="hero">
       <div class="container hero__inner">
-        <p class="eyebrow">Avrasya Tüneli ve Afet Bilinci Eğitim ve Araştırma Derneği iş birliğiyle</p>
-        <h1 class="hero__title">Mahallece</h1>
-        <p class="hero__subtitle">Afet Risk Azaltma Gönüllü Ağı</p>
+        <p class="eyebrow">Afet Bilinci Eğitim ve Araştırma Derneği ve Avrasya Tüneli iş birliğiyle</p>
+        <h1 class="hero__title">
+          <img class="hero__logo" src="assets/img/mahallece-logo.png" width="508" height="443" alt="Mahallece – Afet Risk Azaltma Gönüllü Ağı">
+        </h1>
 
         <dl class="facts">
           <div class="facts__item">
             <dt>Nerede</dt>
-            <dd>Üsküdar ve Kadıköy, Acıbadem mahalleleri</dd>
-          </div>
-          <div class="facts__item">
-            <dt>Pilot okul</dt>
-            <dd>Üsküdar Hasan Tan İlkokulu</dd>
+            <dd>Üsküdar–Acıbadem ve Kadıköy–Koşuyolu Mahalleleri</dd>
           </div>
           <div class="facts__item">
             <dt>Ne zaman</dt>
-            <dd>Ekim 2026 – Ocak 2027</dd>
+            <dd>Aralık 2026 – Mart 2027</dd>
           </div>
         </dl>
 
         <div class="hero__actions">
-          <a class="button button--cta" href="https://form.jotform.com/262603393965061" data-open-form aria-controls="basvuru">
+          <a class="button button--cta button--large" href="https://form.jotform.com/263355999689990" data-open-form aria-controls="basvuru">
             Gönüllü Ol
-            <svg class="button__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
-          </a>
-          <a class="button button--outline" href="belgeler/mahallece-bilgi-notu.pdf" download>
-            <svg class="button__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
-            Bilgi notunu indir (PDF)
           </a>
         </div>
       </div>
     </section>
 
-    <!-- Bilgi notundaki metin: başlık, altında mavi çizgi, altında metin; bölümler alt alta. -->
+    <!-- Bölümler alt alta: başlık, altında mavi çizgi, altında metin. -->
     <div class="container content">
-      <section class="section reveal" aria-labelledby="arka-plan">
-        <h2 class="section__title" id="arka-plan">Arka Plan</h2>
-        <p>Deprem riski ve güvenliği, Avrasya Tüneli'nin tasarımından işletmesine kadar kritik öncelikli konuları arasında yer almaktadır. <strong><em>Mahallece: Afet Risk Azaltma Gönüllü Ağı Projesi</em></strong> bu öncelikli yaklaşımı tünelin sınırlarının ötesine taşımak ve komşu mahallelerde deprem risk azaltma farkındalığını artırmak amacıyla Avrasya Tüneli ile Afet Bilinci Eğitim ve Araştırma Derneği'nin iş birliğiyle hayata geçirilecektir.</p>
+      <section class="intro reveal" aria-label="Giriş">
+        <p class="intro__lede">Beklenen İstanbul depremine <span class="brand-word">“mahallece”</span> hazırlanıyoruz…</p>
+        <p>Depremde yaralanmaların önemli bir kısmı binanın yıkılmasından değil, devrilen dolaplardan, düşen eşyalardan ve kapanan kaçış yollarından kaynaklanır. Bunların çoğu basit önlemlerle azaltılabilir.</p>
       </section>
 
-      <section class="section reveal" aria-labelledby="amac">
-        <h2 class="section__title" id="amac">Amaç</h2>
-        <p>Projenin amacı, mahalle düzeyinde konutların ve okulların beklenen İstanbul depremine hazırlık kapasitesini geliştirmek, afet risk azaltma bilincini yaygınlaştırmak, gönüllülüğü teşvik ederek mahallenin kendi iç dinamikleriyle daha güvenli hale gelmesini desteklemektir.</p>
+      <section class="section reveal" aria-labelledby="neden">
+        <h2 class="section__title" id="neden">Neden Bu Proje?</h2>
+        <p>Deprem güvenliği, Avrasya Tüneli’nin tasarımından işletmesine kadar her aşamada öncelikli bir konu. Bu yaklaşımı tünelin komşusu olan mahallelere taşımak için geliştirilen <strong class="brand-word">Mahallece Projesi</strong>, Afet Bilinci Eğitim ve Araştırma Derneği ile birlikte hayata geçiriliyor.</p>
+        <p><strong class="brand-word">Mahallece</strong>, bu önlemleri bilen ve komşularıyla paylaşan bir gönüllü ağı kurmayı; Acıbadem’i ve Koşuyolu’nu afet risk azaltmada diğer mahallelere örnek olacak bir noktaya taşımayı amaçlıyor.</p>
       </section>
 
-      <section class="section reveal" aria-labelledby="kapsam">
-        <h2 class="section__title" id="kapsam">Kapsam ve Hedef Kitle</h2>
-        <p>Proje, Avrasya Tüneli'nin komşusu olan Üsküdar ve Kadıköy ilçelerindeki Acıbadem mahallelerini kapsamakta olup pilot okul olarak Üsküdar Hasan Tan İlkokulu'nda uygulanacaktır. Projenin hedef kitlesini mahalle sakinleri, okul yönetimi, öğretmenler ve veliler oluşturmaktadır. Ekim 2026 – Ocak 2027 döneminde yürütülecek proje kapsamında mahalle sakinlerinin Toplum Temelli Gönüllülük ve Yapısal Olmayan Tehlikelerin Analizi (YOTA) eğitimlerini tamamlayarak mahallede afet risk azaltma çalışmalarını sürdürecek bir gönüllü ağı oluşturması hedeflenmektedir.</p>
-        <p><em>Proje kapsamında pilot okulda delme, sabitleme gibi herhangi bir fiziksel müdahalede bulunulmayacak sadece deprem anında risk oluşturabilecek yapısal olmayan riskler belirlenerek okul yönetimine raporlanacaktır.</em></p>
+      <!-- ===== Gönüllü olursanız: ara başlık, altında metin ===== -->
+      <section class="section reveal" aria-labelledby="gonullu-olursaniz">
+        <h2 class="section__title" id="gonullu-olursaniz">Gönüllü Olursanız</h2>
+
+        <h3 class="section__subtitle">Ücretsiz eğitimler alırsınız</h3>
+        <p><strong>Yapısal Olmayan Tehlikelerin Analizi (YOTA) Eğitimi:</strong> Boğaziçi Üniversitesi Kandilli Rasathanesi ve Deprem Araştırma Enstitüsü tarafından verilecek bu eğitim 28 Aralık 2026 Pazartesi günü öğleden sonra, yüz yüze yapılacak ve yaklaşık 3 saat sürecek.</p>
+        <p><strong>Toplum Temelli Gönüllülük Eğitimi:</strong> Afet Bilinci Eğitim ve Araştırma Derneği tarafından verilecek bu eğitim Ocak 2027’de yüz yüze yapılacak ve yaklaşık 3 saat sürecek.</p>
+        <p><em>Gönüllü ağına katılmak için iki eğitimin de tamamlanması gerekmektedir.</em></p>
+
+        <h3 class="section__subtitle">Evinizde ve çevrenizde riskleri görmeyi ve azaltmayı öğrenirsiniz</h3>
+        <p>Devrilebilecek eşyalar, kapanabilecek kaçış yolları gibi tehlikeleri fark etmeyi ve bunları nasıl azaltabileceğinizi öğrenir, yaşam ve çalışma alanlarınızda uygulayabilirsiniz.</p>
+
+        <h3 class="section__subtitle">Mahalle gönüllü ağının parçası olursunuz</h3>
+        <p>Proje eğitimlerini tamamladıktan sonra da afet risk azaltma ve farkındalık çalışmalarını sürdüren kalıcı bir mahalle ağının parçası olabilir, mahallenizin afetlere karşı daha dirençli hale gelmesine katkıda bulunmaya devam edebilirsiniz.</p>
       </section>
 
-      <section class="section reveal" aria-labelledby="hedefler">
-        <h2 class="section__title" id="hedefler">Hedefler ve Planlanan Faaliyetler</h2>
+      <!-- ===== Sorular: ana sitedeki kart dili; bej zemin üstünde ayrı kartlar, basınca cevap açılır (JS gerekmez; JS varsa yumuşak açılır) ===== -->
+      <section class="section section--soft reveal" aria-labelledby="sorular">
+        <h2 class="section__title" id="sorular">Aklınıza Takılabilecek Sorular</h2>
 
-        <!-- Bilgi notundaki şema: dört hedef yan yana, aralarında sağa bakan parantez (dar ekranda alt alta). -->
-        <ol class="goals">
-          <li class="goal">
-            <span class="goal__label">Hedef-1</span>
-            <span class="goal__text">
-              <span>Mahallece:<br>Afet Risk Azaltma<br>Gönüllü Ağı</span>
-              <svg class="goal__brace goal__brace--side" viewBox="0 0 24 100" preserveAspectRatio="none" fill="none" aria-hidden="true"><path d="M3 2 C 12 2, 12 5, 12 12 L 12 42 C 12 48, 14 50, 22 50 C 14 50, 12 52, 12 58 L 12 88 C 12 95, 12 98, 3 98" vector-effect="non-scaling-stroke"/></svg>
-              <svg class="goal__brace goal__brace--down" viewBox="0 0 100 24" preserveAspectRatio="none" fill="none" aria-hidden="true"><path d="M2 3 C 2 12, 5 12, 12 12 L 42 12 C 48 12, 50 14, 50 22 C 50 14, 52 12, 58 12 L 88 12 C 95 12, 98 12, 98 3" vector-effect="non-scaling-stroke"/></svg>
-            </span>
-          </li>
-          <li class="goal">
-            <span class="goal__label">Hedef-2</span>
-            <span class="goal__text">
-              <span>Eğitim ve Farkındalık<br>Faaliyetleri</span>
-              <svg class="goal__brace goal__brace--side" viewBox="0 0 24 100" preserveAspectRatio="none" fill="none" aria-hidden="true"><path d="M3 2 C 12 2, 12 5, 12 12 L 12 42 C 12 48, 14 50, 22 50 C 14 50, 12 52, 12 58 L 12 88 C 12 95, 12 98, 3 98" vector-effect="non-scaling-stroke"/></svg>
-              <svg class="goal__brace goal__brace--down" viewBox="0 0 100 24" preserveAspectRatio="none" fill="none" aria-hidden="true"><path d="M2 3 C 2 12, 5 12, 12 12 L 42 12 C 48 12, 50 14, 50 22 C 50 14, 52 12, 58 12 L 88 12 C 95 12, 98 12, 98 3" vector-effect="non-scaling-stroke"/></svg>
-            </span>
-          </li>
-          <li class="goal">
-            <span class="goal__label">Hedef-3</span>
-            <span class="goal__text">
-              <span>Tehlike-Risk Analizi<br>ve Raporlama</span>
-              <svg class="goal__brace goal__brace--side" viewBox="0 0 24 100" preserveAspectRatio="none" fill="none" aria-hidden="true"><path d="M3 2 C 12 2, 12 5, 12 12 L 12 42 C 12 48, 14 50, 22 50 C 14 50, 12 52, 12 58 L 12 88 C 12 95, 12 98, 3 98" vector-effect="non-scaling-stroke"/></svg>
-              <svg class="goal__brace goal__brace--down" viewBox="0 0 100 24" preserveAspectRatio="none" fill="none" aria-hidden="true"><path d="M2 3 C 2 12, 5 12, 12 12 L 42 12 C 48 12, 50 14, 50 22 C 50 14, 52 12, 58 12 L 88 12 C 95 12, 98 12, 98 3" vector-effect="non-scaling-stroke"/></svg>
-            </span>
-          </li>
-          <li class="goal">
-            <span class="goal__label">Hedef-4</span>
-            <span class="goal__text">
-              <span>İzleme, Değerlendirme<br>ve Görünürlük</span>
-            </span>
-          </li>
-        </ol>
+        <div class="faq">
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span class="faq__text">Kimler katılabilir?</span>
+              <svg class="faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <div class="faq__answer">
+              <p>Acıbadem ve Koşuyolu mahallelerinde yaşayan ya da çalışan, 18 yaşını doldurmuş herkes katılabilir.</p>
+            </div>
+          </details>
 
-        <p>Proje sonunda Acıbadem Mahallesi'nde sürdürülebilir bir afet risk azaltma gönüllü ağının oluşturulması, pilot okulda yapısal olmayan tehlike ve risklerin belirlenerek raporlanması ve bu uygulamanın diğer okullar için örnek bir modele dönüştürülmesi beklenmektedir. Bunların yanı sıra mahalle genelinde afet risk farkındalığının yaygınlaşması ve projenin sağlayacağı görünürlükle Acıbadem'in afet risk azaltma alanında “iyi örnek” olma yolunda ilk ve en önemli adımları atması hedeflenmektedir.</p>
-        <p>Projenin başarıyla yürütülebilmesi için paydaşların aktif katılımı büyük önem taşımaktadır. Bu kapsamda okul yönetiminden izin ve iş birliği süreçlerinin yürütülmesi, çalışma takviminin koordine edilmesi, öğretmen ve personelin bilgilendirilmesi, saha çalışmalarına eşlik edilmesi ve KVKK çerçevesinde görsel kullanım izinlerinin sağlanması beklenmektedir. Muhtarlardan ise projenin mahallede duyurulması, gönüllülerin projeye yönlendirilmesi ve mahalle sakinleri ile sivil toplum kuruluşlarıyla iletişimin kurulmasına destek olmaları beklenmektedir.</p>
-        <p>Proje süresince ortaya çıkacak tüm giderler Avrasya Tüneli ve Afet Bilinci Eğitim ve Araştırma Derneği tarafından karşılanacak olup paydaşların herhangi bir maddi yükümlülük üstlenmesi beklenmemektedir.</p>
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span class="faq__text">Daha önce afet eğitimi almadım, katılabilir miyim?</span>
+              <svg class="faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <div class="faq__answer">
+              <p>Elbette. Herhangi bir ön bilgi ya da deneyim gerekmiyor. Eğitimler, konuya ilk kez başlayanlar düşünülerek hazırlandı.</p>
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span class="faq__text">Ne kadar zaman ayırmam gerekir?</span>
+              <svg class="faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <div class="faq__answer">
+              <p>Gönüllü ağına katılmak için her biri yaklaşık 3 saat süren iki eğitimi de tamamlamanız gerekiyor: 28 Aralık 2026’daki YOTA Eğitimi ve Ocak 2027’deki Toplum Temelli Gönüllülük Eğitimi. Eğitimlerden sonraki ağ çalışmalarına kendi zamanınıza göre katılabilirsiniz.</p>
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span class="faq__text">Eğitimler ücretli mi?</span>
+              <svg class="faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <div class="faq__answer">
+              <p>Hayır, tüm eğitim ve faaliyetler ücretsizdir.</p>
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span class="faq__text">Eğitimler için servis desteği var mı?</span>
+              <svg class="faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <div class="faq__answer">
+              <p>Evet. Acıbadem ve Koşuyolu mahallelerinden eğitimlere gidiş ve dönüş için ücretsiz servis sağlanacaktır. Saat ve durak bilgileri, başvurunuzun değerlendirilmesinin ardından size ayrıca bildirilecektir.</p>
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span class="faq__text">Son başvuru tarihi ne zaman? Kontenjan var mı?</span>
+              <svg class="faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <div class="faq__answer">
+              <p>Başvurular 24 Aralık 2026 Perşembe 23.59’a kadar açıktır. Eğitimler 40 kişilik kontenjanla sınırlıdır ve kontenjan dolduğunda başvurular kapatılacaktır.</p>
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span class="faq__text">Başvurduktan sonra süreç nasıl işleyecek?</span>
+              <svg class="faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <div class="faq__answer">
+              <p>Başvurunuz bize ulaştıktan sonra sizinle formda belirttiğiniz e-posta adresi veya telefon numarası üzerinden iletişime geçeceğiz. Eğitim yeri, saati ve servis bilgileri size ayrıca iletilecektir.</p>
+            </div>
+          </details>
+        </div>
       </section>
 
       <!-- ===== Gönüllü Ol ===== -->
       <section class="section reveal" aria-labelledby="gonullu-ol">
         <h2 class="section__title" id="gonullu-ol">Gönüllü Ol</h2>
-        <p>Mahallenizin gönüllü ağına katılmak için başvuru formunu doldurun. Form bu sayfada açılır; başka bir siteye yönlendirilmezsiniz.</p>
+        <p>Mahallenizin gönüllü ağına katılmak için formu doldurun. Form bu sayfada açılır.</p>
         <p class="section__action">
-          <a class="button button--cta button--large" href="https://form.jotform.com/262603393965061" data-open-form aria-controls="basvuru" aria-expanded="false">
+          <a class="button button--cta button--large" href="https://form.jotform.com/263355999689990" data-open-form aria-controls="basvuru" aria-expanded="false">
             Başvuru formunu aç
-            <svg class="button__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
           </a>
         </p>
       </section>
@@ -194,7 +241,7 @@
         </div>
         <p class="form-panel__help">
           Form açılmadıysa
-          <a href="https://form.jotform.com/262603393965061" target="_blank" rel="noopener">yeni sekmede açabilirsiniz</a>.
+          <a href="https://form.jotform.com/263355999689990" target="_blank" rel="noopener">yeni sekmede açabilirsiniz</a>.
         </p>
       </div>
     </section>
@@ -203,8 +250,8 @@
   <footer class="footer">
     <div class="container footer__inner">
       <p class="footer__title">Mahallece: Afet Risk Azaltma Gönüllü Ağı</p>
-      <p>Avrasya Tüneli ile Afet Bilinci Eğitim ve Araştırma Derneği'nin iş birliğiyle yürütülmektedir.</p>
-      <p><a href="mailto:afetbilinci.ead@gmail.com">afetbilinci.ead@gmail.com</a></p>
+      <p>Afet Bilinci Eğitim ve Araştırma Derneği ve Avrasya Tüneli iş birliğiyle yürütülmektedir.</p>
+      <p>İletişim: <a href="mailto:bilgi@afetbilinci.org">bilgi@afetbilinci.org</a></p>
     </div>
   </footer>
 

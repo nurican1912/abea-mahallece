@@ -11,7 +11,7 @@
 (function () {
   'use strict';
 
-  var FORM_ID = '262603393965061';
+  var FORM_ID = '263355999689990';
   var FORM_ORIGIN = 'https://form.jotform.com';
   var FORM_URL = FORM_ORIGIN + '/' + FORM_ID;
   /* Jotform'un gömme betiği: çerçevenin yüksekliğini formun sayfasına göre ayarlar. */
@@ -125,6 +125,63 @@
     // Doğrudan forma götüren bağlantı: …/#basvuru
     if (window.location.hash === '#basvuru') openForm();
   }
+
+  /* ---- Sorular: yumuşak açılıp kapanma --------------------------------------- */
+
+  /*
+   * Sorular <details> ile yapıldı: JS olmadan da açılıp kapanır. JS varsa
+   * cevap kutusunun yüksekliği yumuşakça değişir — ana sitedeki açılır panelle
+   * aynı süre ve eğri. Hareket azaltma tercihinde tarayıcının kendi (anlık)
+   * davranışı kalır. Animasyon sürerken yeniden basılırsa bulunduğu yerden
+   * geri döner.
+   */
+  var EASE = 'cubic-bezier(0.4, 0, 0.2, 1)';
+
+  function toggleFaq(event) {
+    var item = event.currentTarget.parentNode;
+    var answer = item.querySelector('.faq__answer');
+    if (reduceMotion || !answer || typeof answer.animate !== 'function') return;
+    event.preventDefault();
+
+    var closing = item.classList.contains('is-closing');
+    // O anki yükseklik (animasyonun ortası olabilir). Kapalıyken 0 alınır: tarayıcı
+    // kapalı cevabı gizlese de ölçünce tam boyunu verebiliyor.
+    var from = item.open ? answer.getBoundingClientRect().height : 0;
+    if (item.faqAnimation) item.faqAnimation.cancel();
+
+    if (!item.open || closing) {
+      // Aç
+      item.classList.remove('is-closing');
+      item.open = true;
+      var to = answer.scrollHeight;
+      item.faqAnimation = answer.animate(
+        [
+          { height: from + 'px', opacity: closing ? 1 : 0, transform: closing ? 'none' : 'translateY(-6px)' },
+          { height: to + 'px', opacity: 1, transform: 'none' },
+        ],
+        { duration: 280, easing: EASE },
+      );
+      item.faqAnimation.onfinish = function () { item.faqAnimation = null; };
+    } else {
+      // Kapat: önce görünüm "kapalı"ya döner (ok, halka), cevap kısalınca kapanır
+      item.classList.add('is-closing');
+      item.faqAnimation = answer.animate(
+        [
+          { height: from + 'px', opacity: 1 },
+          { height: '0px', opacity: 0 },
+        ],
+        { duration: 220, easing: EASE },
+      );
+      item.faqAnimation.onfinish = function () {
+        item.open = false;
+        item.classList.remove('is-closing');
+        item.faqAnimation = null;
+      };
+    }
+  }
+
+  var faqQuestions = document.querySelectorAll('.faq__question');
+  for (var q = 0; q < faqQuestions.length; q++) faqQuestions[q].addEventListener('click', toggleFaq);
 
   /* ---- Bölümlerin belirmesi -------------------------------------------------- */
 

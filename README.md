@@ -22,17 +22,24 @@ Yayın: Vercel bu depoyu olduğu gibi yayınlar (ayar gerekmez). `main` dalına 
 
 | Dosya | İçerik |
 |---|---|
-| `index.html` | Sayfanın tamamı: metinler, bölümler, logolar |
-| `assets/css/style.css` | Görünüm. Renkler en üstte (`:root`) tanımlı |
+| `index.html` | Sayfanın tamamı: metinler, bölümler, sorular, logolar |
+| `assets/css/style.css` | Görünüm. Renkler en üstte (`:root`) tanımlı, Mahallece logosundan alındı |
 | `assets/js/main.js` | Formun sayfa içinde açılması, bölümlerin belirmesi |
-| `assets/img/` | Avrasya Tüneli logosu, site ikonu |
-| `belgeler/mahallece-bilgi-notu.pdf` | "Bilgi notunu indir" butonunun verdiği dosya |
+| `assets/img/` | Mahallece logosu, Avrasya Tüneli logosu, sekme ikonu, paylaşım önizleme görseli |
 
-Metinler bilgi notundan (`Mahallece.Bilgi Notu.pdf`) alındı.
+Metinler `MAHALLECE.docx`ten (Aralık 2026 revizyonu) alındı. Logonun orijinal dosyası olmadığından
+Mahallece logosu bu Word dosyasının içindeki şeffaf PNG'den çıkarıldı; orijinal (SVG) gelirse
+`assets/img/` içindeki dosyalar onunla yenilenir.
+
+"Aklınıza Takılabilecek Sorular" bölümü tarayıcının kendi açılır kutusuyla (`<details>`) yapıldı;
+JavaScript olmadan da çalışır, JavaScript varsa `main.js` cevabı yumuşakça açıp kapatır (ana sitedeki
+açılır panelle aynı süre ve eğri). Görünüm ana sitenin kart dilini izler: bej zemin, beyaz kartlar,
+açık soruda turkuaz halka ve alt çizgi. Yeni soru eklemek için `index.html`'de bir
+`<details class="faq__item">` bloğu kopyalanıp metni değiştirilir.
 
 ## Gönüllü başvuru formu
 
-Form Jotform'da durur (`form.jotform.com/262603393965061`) ve sayfanın içinde bir çerçevede açılır; ziyaretçi siteden çıkmaz.
+Form Jotform'da durur (`form.jotform.com/263355999689990`) ve sayfanın içinde bir çerçevede açılır; ziyaretçi siteden çıkmaz.
 
 - Form ancak "Gönüllü Ol" butonuna basılınca yüklenir.
 - Formdaki her değişiklik Jotform'da yapılır; sitede kendiliğinden görünür.
@@ -46,3 +53,4 @@ Site şu an demo olduğu için arama motorlarına kapalı. Yayına alırken:
 1. `index.html` içindeki `<meta name="robots" content="noindex, nofollow">` satırı silinir.
 2. `robots.txt` içindeki `Disallow: /` satırı `Allow: /` yapılır.
 3. Vercel'de alan adı (`mahallece.afetbilinci.org`) projeye eklenir ve alan adının DNS kayıtlarına Vercel'in verdiği kayıt girilir.
+4. Alan adı bağlanınca `index.html`'deki `og:image` adresi (`https://abea-mahallece.vercel.app/...`) yeni alan adıyla değiştirilir. Bu, bağlantı WhatsApp'ta paylaşılınca çıkan önizleme görselidir; adresi tam yazılmak zorundadır.
