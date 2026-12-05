@@ -13,8 +13,9 @@
   --brand-text: #0b74a8;     /* aynı mavinin koyusu — mavi yazı gerekirse bu */
   --abea: #28ade5;           /* Afet Bilinci EAD logosunun kendi turkuazı — yalnızca o logo */
   --primary: #1d4561;        /* koyu lacivert — ikincil buton, üst yazı */
-  --cta: #f0b83c;            /* logonun sarısı — yalnızca "Gönüllü Ol" */
+  --cta: #f0b83c;            /* logonun sarısı — yalnızca "Eğitime Katıl" butonları */
   --cta-strong: #e4a62a;
+  --accent: #e06a1b;         /* logonun turuncusu (biraz koyu: beyazda büyük başlıkta okunur) */
   --ink: #142c3c;            /* gövde metni — logodaki yazının laciverti */
   --muted: #5b7787;
   --surface: #ffffff;        /* sayfanın zemin rengi */
@@ -56,8 +57,8 @@ body {
 img,
 svg { display: block; max-width: 100%; }
 
-h1, h2, h3, h4, p, dl, dd, ol { margin: 0; }
-ol { padding: 0; list-style: none; }
+h1, h2, h3, h4, p, ul, ol { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
 
 a { color: inherit; }
 
@@ -99,8 +100,8 @@ a { color: inherit; }
   text-wrap: balance;
 }
 
-/* Metin içinde "Mahallece" vurgusu (Word'deki mavi kelimeler) */
-.brand-word { color: var(--brand-text); font-weight: 600; }
+/* Başlıktaki "Mahallece" vurgusu (Word'deki turuncu kelime) */
+.accent-word { color: var(--accent); }
 
 /* ---- Butonlar ------------------------------------------------------------ */
 
@@ -162,76 +163,64 @@ a { color: inherit; }
 .logos__divider { width: 1px; height: 2rem; flex-shrink: 0; background: var(--line); }
 .logos__partner { width: auto; height: 1.75rem; }
 
-/* ---- Giriş: ortalanmış logo, nerede / ne zaman, çağrı ----------------------- */
+/* ---- Giriş: ortalanmış logo, eğitimin adı, çağrı, tarih / yer / servis ------ */
 
 .hero__inner { padding-block: 2.5rem 3rem; text-align: center; }
 
 .hero__title { margin-top: 1.5rem; }
 
+/* Yatay logo: simge solda, "mahallece" sağda */
 .hero__logo {
-  width: min(16rem, 72vw);
+  width: min(22rem, 84vw);
   height: auto;
   margin-inline: auto;
 }
 
-/* İki bilgi; çerçeve yok. Dar ekranda alt alta, genişte yan yana; arada ince çizgi. */
-.facts {
-  display: grid;
-  max-width: 36rem;
-  margin: 2rem auto 0;
-}
-
-/* "KADIKÖY": bilginin ana satırı */
-.facts__main {
+/* Eğitimin adı (Word'deki gibi büyük harf, iki satır) */
+.hero__event {
   display: block;
+  margin-top: 1.75rem;
   font-family: var(--font-display);
-  font-size: 1.25rem;
+  font-size: clamp(1.25rem, 4.2vw, 1.75rem);
   font-weight: 600;
-  letter-spacing: 0.06em;
-}
-
-.facts__item { padding: 1rem 1.25rem; }
-.facts__item + .facts__item { border-top: 1px solid var(--line); }
-
-.facts dt {
-  font-family: var(--font-display);
-  font-size: 0.8125rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-
-.facts dd { margin-top: 0.25rem; font-size: 1.125rem; font-weight: 500; line-height: 1.35; text-wrap: balance; }
-
-.hero__actions { display: flex; justify-content: center; margin-top: 2rem; }
-
-/* ---- Açılış metni ---------------------------------------------------------- */
-
-.intro {
-  padding-top: 2.5rem;
-  border-top: 1px solid var(--line);
-}
-
-.intro__lede {
-  font-family: var(--font-display);
-  font-size: clamp(1.5rem, 5vw, 2rem);
-  font-weight: 600;
-  line-height: 1.2;
+  letter-spacing: 0.04em;
+  line-height: 1.25;
   text-wrap: balance;
 }
 
-.intro > p + p { margin-top: 1rem; }
+.hero__actions { display: flex; justify-content: center; margin-top: 1.75rem; }
+
+/* Tarih, yer, servis: alt alta üç satır; ilki öne çıkar. */
+.hero__details {
+  display: grid;
+  gap: 0.125rem;
+  margin-top: 1.5rem;
+  font-size: 1.0625rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.hero__date {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
 
 /* ---- Bölümler: başlık → mavi çizgi → metin (hepsi ortalı) ------------------ */
 
 .content { padding-bottom: 3.5rem; text-align: center; }
 
 /* Ortalı paragraflar çok uzun satıra yayılmasın */
-.intro > p,
 .section > p { max-width: 42rem; margin-inline: auto; }
 
 .section { padding-top: 3rem; }
+
+/* İlk bölüm: girişten ince bir çizgiyle ayrılır. */
+.section--first { padding-top: 2.5rem; border-top: 1px solid var(--line); }
+
+/* Kaynak notu ("* Boğaziçi Üniversitesi …") */
+.section > .section__note { margin-top: 1rem; font-size: 0.875rem; color: var(--muted); }
 
 .section__title {
   font-family: var(--font-display);
@@ -266,6 +255,29 @@ a { color: inherit; }
 }
 
 .section > .section__subtitle + p { margin-top: 0.625rem; }
+
+/* Kazanımlar: madde işareti yok; maddeler alt alta, aralarında ince çizgi (yazılar ortalı). */
+.gains {
+  max-width: 36rem;
+  margin: 1.5rem auto 0;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.gains li { padding-block: 0.75rem; text-wrap: balance; }
+.gains li + li { border-top: 1px solid var(--line); }
+
+/* Projeyi yürütenler: soruların altında, logonun mavisiyle */
+.credits {
+  max-width: 42rem;
+  margin: 3rem auto 0;
+  font-family: var(--font-display);
+  font-size: 1.1875rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--brand-text);
+  text-wrap: balance;
+}
 
 /* ---- Sorular: ana sitedeki kart dili ---------------------------------------- */
 /*
@@ -467,10 +479,7 @@ a { color: inherit; }
   .logos__abea { height: 2.75rem; }
   .logos__partner { height: 2rem; }
 
-  .hero__logo { width: 18rem; }
-
-  .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .facts__item + .facts__item { border-top: 0; border-left: 1px solid var(--line); }
+  .hero__logo { width: 26rem; }
 }
 
 @media (min-width: 64rem) {
@@ -479,7 +488,7 @@ a { color: inherit; }
   .logos__divider { height: 2.5rem; }
   .logos__partner { height: 2.375rem; }
   .hero__inner { padding-block: 3.5rem 3.5rem; }
-  .hero__logo { width: 20rem; }
+  .hero__logo { width: 30rem; }
   .section { padding-top: 3.5rem; }
   .content { padding-bottom: 5rem; }
 }

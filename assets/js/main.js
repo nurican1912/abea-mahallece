@@ -1,7 +1,7 @@
 /*
  * Mahallece — sayfa davranışları
  *
- * 1) "Gönüllü Ol": Jotform'u başka sayfaya gitmeden, sayfanın içinde açar.
+ * 1) "Eğitime Katıl": Jotform'u başka sayfaya gitmeden, sayfanın içinde açar.
  *    Form ancak butona basılınca yüklenir (sayfa hızlı açılır; ziyaretçi
  *    istemeden Jotform'a bağlantı kurulmaz).
  * 2) Bölümlerin görünür olunca belirmesi.
