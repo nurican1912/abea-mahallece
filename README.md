@@ -28,7 +28,8 @@ Yayın: Vercel bu depoyu olduğu gibi yayınlar (ayar gerekmez). `main` dalına 
 | `assets/img/` | Mahallece logosu, Avrasya Tüneli logosu, sekme ikonu, paylaşım önizleme görseli |
 
 Metinler `Mahallece WEB içerik.docx`ten (5 Aralık 2026) kelimesi kelimesine alındı. Sayfa artık
-YOTA Temel Eğitimi'ne (28 Aralık 2026, Kandilli) çağrı yapar.
+YOTA Temel Eğitimi'ne (28 Aralık 2026) çağrı yapar. Aralık 2026 revizyonuyla eğitim yeri sitede
+yazılmaz; katılımcılara kayıt sonrasında bildirilir.
 
 Logonun orijinal dosyası olmadığından Mahallece logosu (`mahallece-logo.svg`) eldeki en büyük
 görselden (1600 px) vektöre çevrildi: şekiller kenar izlemeyle çizildi, halkaların renkleri görselden
